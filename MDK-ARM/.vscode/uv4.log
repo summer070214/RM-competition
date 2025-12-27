@@ -1,0 +1,18 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil5\core\ARM\ARMCC\Bin'
+Build target 'competition_p1'
+Note: source file '..\USER\smallmoto.c' - object file renamed from 'competition_p1\smallmoto.o' to 'competition_p1\smallmoto_1.o'.Note: source file '..\USER\TTmoto.c' - object file renamed from 'competition_p1\TTmoto.o' to 'competition_p1\ttmoto_1.o'.Note: source file '..\USER\uartpr.c' - object file renamed from 'competition_p1\uartpr.o' to 'competition_p1\uartpr_1.o'.Note: source file '..\USER\serve arm.c' - object file renamed from 'competition_p1\serve arm.o' to 'competition_p1\serve arm_1.o'.Note: source file '..\USER\serve gun.c' - object file renamed from 'competition_p1\serve gun.o' to 'competition_p1\serve gun_1.o'.compiling uartpr.c...
+compiling main.c...
+..\USER\serve arm.h(1): warning:  #14-D: extra text after expected end of preprocessing directive
+  #ifndef SERVE ARM_H
+..\USER\serve gun.h(1): warning:  #14-D: extra text after expected end of preprocessing directive
+  #ifndef SERVE GUN_H
+../Core/Src/main.c: 2 warnings, 0 errors
+linking...
+competition_p1\competition_p1.axf: Error: L6218E: Undefined symbol Remote (referred from uartpr_1.o).
+competition_p1\competition_p1.axf: Error: L6218E: Undefined symbol rx_buffer (referred from uartpr_1.o).
+Not enough information to list image symbols.
+Not enough information to list load addresses in the image map.
+Finished: 2 information, 0 warning and 2 error messages.
+"competition_p1\competition_p1.axf" - 2 Error(s), 2 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02
